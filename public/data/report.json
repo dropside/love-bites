@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T20:37:50.341Z",
+  "generatedAt": "2026-11-29T21:38:21.277Z",
   "recipes": {
     "totalDistinct": 2302,
     "candidatesBeforeDedupe": 2390,
@@ -48,33 +48,33 @@
   },
   "woolworths": {
     "source": "neon-ninja/woolies public snapshot of Woolworths NZ online prices",
-    "observedAt": "2026-11-21T17:02:56.000Z",
+    "observedAt": "2026-11-29T17:03:03.000Z",
     "storeContext": "Generic online pricing: the snapshot does not identify a specific store",
-    "uniqueProducts": 11072,
+    "uniqueProducts": 11071,
     "categories": {
-      "Pantry": 4812,
-      "Fridge & Deli": 1723,
-      "Beer & Wine": 1326,
-      "Drinks": 1206,
-      "Frozen": 685,
-      "Bakery": 441,
-      "Dinner": 329,
-      "Fruit & Veg": 318,
-      "Meat & Poultry": 208,
-      "Fish & Seafood": 24
+      "Pantry": 4801,
+      "Fridge & Deli": 1726,
+      "Beer & Wine": 1328,
+      "Drinks": 1207,
+      "Frozen": 683,
+      "Bakery": 442,
+      "Dinner": 330,
+      "Fruit & Veg": 322,
+      "Meat & Poultry": 207,
+      "Fish & Seafood": 25
     },
-    "validPrices": 11072,
-    "withPackQuantity": 10204,
-    "variableWeight": 215,
-    "onSpecial": 4098,
+    "validPrices": 11071,
+    "withPackQuantity": 10205,
+    "variableWeight": 214,
+    "onSpecial": 4115,
     "storeSpecificObservations": 0,
     "rejects": {
-      "non-food department": 6328
+      "non-food department": 6306
     },
     "matching": {
       "canonicalIngredients": 199,
       "canonicalMatched": 196,
-      "productsInMatchTable": 1630,
+      "productsInMatchTable": 1628,
       "ingredientLinesInReliableRecipes": 15516,
       "ingredientLinesWithProductMatch": 14912,
       "lineMatchCoveragePct": 96.1,
