@@ -1,6 +1,6 @@
 # Love Bites data quality report
 
-Generated 2026-11-29T21:38:21.277Z. Every number below is counted from the catalogue files; nothing is estimated.
+Generated 2026-12-06T21:41:51.240Z. Every number below is counted from the catalogue files; nothing is estimated.
 
 ## Recipes
 - Total distinct: **2302** (from 2390 candidates, 88 duplicates removed)
@@ -20,10 +20,10 @@ Generated 2026-11-29T21:38:21.277Z. Every number below is counted from the catal
 
 ## Woolworths NZ
 - Source: neon-ninja/woolies public snapshot of Woolworths NZ online prices
-- Observed: 2026-11-29T17:03:03.000Z
+- Observed: 2026-12-06T17:03:12.000Z
 - Store context: Generic online pricing: the snapshot does not identify a specific store
-- Unique products: **11071**; valid prices: 11071; pack quantities: 10205; variable weight: 214
-- On special: 4115. Store-specific observations: 0
+- Unique products: **11068**; valid prices: 11068; pack quantities: 10204; variable weight: 212
+- On special: 4427. Store-specific observations: 0
 - Canonical ingredients matched: 196/199
 - Ingredient line match coverage: **96.1%** (14912/15516)
 - Used but unmatched: rocket, caraway
