@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T21:41:51.240Z",
+  "generatedAt": "2026-12-14T04:54:46.094Z",
   "recipeCount": 2302,
   "chunks": 24,
   "products": {
@@ -8,9 +8,9 @@
     "source": "neon-ninja/woolies public snapshot of Woolworths NZ online prices",
     "sourceUrl": "https://github.com/neon-ninja/woolies",
     "sourceLicense": "Repository MIT; prices are factual observations by a third party",
-    "observedAt": "2026-12-06T17:03:12.000Z",
-    "importedAt": "2026-12-06T21:41:44.087Z",
+    "observedAt": "2026-12-07T17:03:06.000Z",
+    "importedAt": "2026-12-14T04:54:41.549Z",
     "storeContext": "Generic online pricing: the snapshot does not identify a specific store",
-    "productCount": 11068
+    "productCount": 11067
   }
 }
